@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>History – Speech to Text</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><nav>
+  <span class="brand">🎙️ Speech to Text</span>
+  <a href="/">Speak</a>
+  <a href="/dashboard.html" class="active">History</a>
+</nav></header>
+<main>
+  <h1>Transcription history</h1>
+
+  <div class="card">
+    <strong>Add new</strong>
+    <textarea id="newText" placeholder="Type or paste a transcription…" style="margin:8px 0"></textarea>
+    <button id="addBtn">Add</button>
+  </div>
+
+  <div class="card row">
+    <input type="search" id="search" placeholder="Search transcriptions…">
+    <span class="status" id="count"></span>
+  </div>
+
+  <div id="list"></div>
+  <div class="pager">
+    <button class="secondary" id="prev">← Prev</button>
+    <span id="pageInfo"></span>
+    <button class="secondary" id="next">Next →</button>
+  </div>
+</main>
+<div class="toast" id="toast"></div>
+<script src="/dashboard.js"></script>
+</body>
+</html>

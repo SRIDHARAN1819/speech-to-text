@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Speech to Text</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><nav>
+  <span class="brand">🎙️ Speech to Text</span>
+  <a href="/" class="active">Speak</a>
+  <a href="/dashboard.html">History</a>
+</nav></header>
+<main>
+  <h1>Live transcription</h1>
+  <div class="card">
+    <div class="row">
+      <label>Engine
+        <select id="engine">
+          <option value="gemini">Gemini Live (best for Hindi + English)</option>
+          <option value="browser">Browser speech (Chrome)</option>
+        </select>
+      </label>
+      <label>Language
+        <select id="lang">
+          <option value="auto">Auto (Hindi + English mixed)</option>
+          <option value="hi-IN">Hindi</option>
+          <option value="en-IN">English (India)</option>
+          <option value="ta-IN">Tamil</option>
+        </select>
+      </label>
+    </div>
+  </div>
+
+  <div class="card">
+    <div id="transcript"><span class="placeholder">Press Start and speak. Your words will appear here live…</span></div>
+    <p class="status" id="status"></p>
+    <div class="row">
+      <button id="startBtn">▶ Start</button>
+      <button id="stopBtn" class="secondary" disabled>■ Stop &amp; Save</button>
+      <button id="clearBtn" class="secondary">Clear</button>
+    </div>
+  </div>
+</main>
+<div class="toast" id="toast"></div>
+<script src="/app.js"></script>
+</body>
+</html>
